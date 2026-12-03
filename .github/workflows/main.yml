@@ -6,16 +6,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q Aurora-Android.zip
+      - name: Fix code
+        run: sed -i 's/AnimatedVisibility(/androidx.compose.animation.AnimatedVisibility(/g' Aurora/app/src/main/java/com/aurora/browser/MainActivity.kt
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: 8.7
-      - run: gradle assembleDebug --no-daemon
-        working-directory: Aurora
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Aurora-APK
-          path: Aurora/app/build/outputs/apk/debug/app-debug.apk
+          java-
