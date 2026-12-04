@@ -2,6 +2,10 @@
 
 Лёгкий Android-браузер в стиле **Material You (Material 3)**: плавные анимации, динамические цвета и ничего лишнего.
 
+<img width="1440" height="2912" alt="Screenshot_20261204_184630_Aurora" src="https://github.com/user-attachments/assets/c1f349da-c72e-48c1-8d1e-fe8ee61834dc" />
+
+---
+
 ## Возможности
 
 - **Material You**: цвета из обоев (Android 12+) или один из семи акцентов, выбор при первом запуске
